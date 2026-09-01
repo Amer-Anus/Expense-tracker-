@@ -13,7 +13,6 @@ transactionFormE1.addEventListener("submit", addTransaction);
 function addTransaction(e) {
     e.preventDefault();
 
-
     const description = descriptionE1.value.trim();
     const amount = parseFloat(amountE1.value);
 
@@ -71,7 +70,6 @@ function updateSummary() {
     .filter((transaction) => transaction.amount < 0)
     .reduce((acc, transaction) => acc + transaction.amount, 0);
 
-
     balanceE1.textContent = formatCurrency(balance);
     incomeAmountE1.textContent = formatCurrency(income);
     expenseAmountE1.textContent = formatCurrency(expenses);
@@ -93,7 +91,6 @@ function removeTransaction(id) {
     updateTransactionList();
     updateSummary();
 }
-
 
 updateTransactionList();
 updateSummary();
